@@ -1,3 +1,5 @@
+![](https://assets.entrepreneur.com/content/16x9/822/20150210142929-productivity-computer-home-office-work-tools.jpeg)
+
 **12 Tipps um gesund während der Arbeit von zu Hause zu bleiben**
 
 Für viele von uns erfordert gehen ins Büro sogar keine Überschrift aus der Tür. Mehr als 30 Millionen Amerikaner arbeiten von zu Hause, und Prognose von Forrester Research USA Telearbeit sagt eine Anzahl um 63 Millionen bis nächstes Jahr steigen--was bedeutet, dass 43 Prozent der US-Arbeitskräfte Remote funktioniert.
